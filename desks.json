@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:21:44.717617Z",
+  "generated_at": "2026-11-29T08:26:40.540227Z",
   "seed": false,
   "wallet": {
     "address": "FE7DrfLDUV6868MFK2YEDVMNtj4X7G92bUFsbdS7frnX",
@@ -19,14 +19,14 @@
       "stack_token": 0.667738598,
       "stack_usdc": 33.533255,
       "baseline": 1.112894,
-      "earned_token_equiv": 0.028732155,
-      "guard_drawdown_from_peak_pct": -0.413,
+      "earned_token_equiv": 0.02964758,
+      "guard_drawdown_from_peak_pct": -0.333,
       "guard_status": "watching",
       "halted": false,
-      "live_price": 70.762,
-      "price_at": "2026-11-29T08:16:47.349Z",
+      "live_price": 70.6256,
+      "price_at": "2026-11-29T08:21:47.871Z",
       "price_source": "jupiter",
-      "change_pct_vs_ref": -2.549,
+      "change_pct_vs_ref": -2.737,
       "reference_set_at": "2026-11-27T02:26:45.307Z",
       "reference_set_at_source": "derived from latest TRADE_EXECUTED (sell, tx 5aVMchc8rmtHwYwAF6X3LgYo2v7rwq3a4UtpdMWKtCQ8xSYcM8qbMkQXzJyrbThLUyPnXAs4u7io4VDZDanFAMRc)"
     },
@@ -41,14 +41,14 @@
       "stack_token": 118110.873801,
       "stack_usdc": 13.382085,
       "baseline": 167094.044994,
-      "earned_token_equiv": 5575.231449,
-      "guard_drawdown_from_peak_pct": -3.539,
+      "earned_token_equiv": 6346.70973,
+      "guard_drawdown_from_peak_pct": -3.108,
       "guard_status": "watching",
       "halted": false,
-      "live_price": 0.0002453,
-      "price_at": "2026-11-29T08:18:53.439Z",
+      "live_price": 0.0002419,
+      "price_at": "2026-11-29T08:23:44.911Z",
       "price_source": "jupiter",
-      "change_pct_vs_ref": 7.03,
+      "change_pct_vs_ref": 5.537,
       "reference_set_at": "2026-11-25T09:43:55.742Z",
       "reference_set_at_source": "derived from latest TRADE_EXECUTED (buy, tx EHNWMzfUPXibnfgQhBVYeycJhFz41Wmusb1QzHgY5W5vpUXvc3MoWpWs8yC81xL5CVC4gFaiwAp7A29V8J5eF3p)"
     },
@@ -63,14 +63,14 @@
       "stack_token": 38.736027,
       "stack_usdc": 7.963834,
       "baseline": 103.296072,
-      "earned_token_equiv": -4.085042,
-      "guard_drawdown_from_peak_pct": -6.201,
+      "earned_token_equiv": -3.874892,
+      "guard_drawdown_from_peak_pct": -6.002,
       "guard_status": "WARNING",
       "halted": false,
-      "live_price": 0.131688,
-      "price_at": "2026-11-29T08:21:10.236Z",
+      "live_price": 0.131232,
+      "price_at": "2026-11-29T08:26:13.531Z",
       "price_source": "jupiter",
-      "change_pct_vs_ref": -1.321,
+      "change_pct_vs_ref": -1.663,
       "reference_set_at": "2026-11-26T08:37:52.000Z",
       "reference_set_at_source": "derived from latest TRADE_EXECUTED (sell, tx 5wYVgiGqNobq6NK9GdDtGfuooueKkNaWY2UmX1ofLM8pvyseTQZoutnjzo6c7Doa8dWPm55LbCrxaZzouP4QGuxL)"
     },
@@ -85,14 +85,14 @@
       "stack_token": 3.784398,
       "stack_usdc": 7.973551,
       "baseline": 10.091726,
-      "earned_token_equiv": -0.018943,
-      "guard_drawdown_from_peak_pct": -2.864,
+      "earned_token_equiv": -0.014777,
+      "guard_drawdown_from_peak_pct": -2.824,
       "guard_status": "watching",
       "halted": false,
-      "live_price": 1.2679808,
-      "price_at": "2026-11-29T08:17:13.624Z",
+      "live_price": 1.2671413,
+      "price_at": "2026-11-29T08:22:13.505Z",
       "price_source": "jupiter",
-      "change_pct_vs_ref": -7.539,
+      "change_pct_vs_ref": -7.6,
       "reference_set_at": "2026-11-27T09:37:17.938Z",
       "reference_set_at_source": "derived from latest TRADE_EXECUTED (sell, tx 32YHfMUGfpKLxiJn94EUbhGs3pjpcjnbdabCwR52cjpHuxmSuNu1NSzWYsX8icB8G3h2htGK9Wy8maxwhMGFBcdh)"
     }
@@ -110,28 +110,28 @@
   ],
   "decisions": [
     {
-      "at": "2026-11-29T08:16:47.349Z",
+      "at": "2026-11-29T08:21:47.871Z",
       "desk": "sol",
       "decision": "hold",
-      "reason": "HOLD \u2014 price -2.55% from reference, inside the \u00b15% band (buy <= $68.9821 / sell >= $76.2434)"
+      "reason": "HOLD \u2014 price -2.74% from reference, inside the \u00b15% band (buy <= $68.9821 / sell >= $76.2434)"
     },
     {
-      "at": "2026-11-29T08:17:13.624Z",
+      "at": "2026-11-29T08:22:13.505Z",
       "desk": "ray",
       "decision": "hold",
-      "reason": "HOLD \u2014 price -7.54% from reference, inside the \u00b110% band (buy <= $1.2342276 / sell >= $1.5085004)"
+      "reason": "HOLD \u2014 price -7.60% from reference, inside the \u00b110% band (buy <= $1.2342276 / sell >= $1.5085004)"
     },
     {
-      "at": "2026-11-29T08:18:53.439Z",
+      "at": "2026-11-29T08:23:44.911Z",
       "desk": "happy",
       "decision": "hold",
-      "reason": "HOLD \u2014 price +7.03% from reference, inside the \u00b110% band (buy <= $0.0002063 / sell >= $0.0002521)"
+      "reason": "HOLD \u2014 price +5.54% from reference, inside the \u00b110% band (buy <= $0.0002063 / sell >= $0.0002521)"
     },
     {
-      "at": "2026-11-29T08:21:10.236Z",
+      "at": "2026-11-29T08:26:13.531Z",
       "desk": "wif",
       "decision": "hold",
-      "reason": "HOLD \u2014 price -1.32% from reference, inside the \u00b110% band (buy <= $0.1201062 / sell >= $0.1467965)"
+      "reason": "HOLD \u2014 price -1.66% from reference, inside the \u00b110% band (buy <= $0.1201062 / sell >= $0.1467965)"
     }
   ],
   "trades": [
@@ -381,7 +381,7 @@
       "top20_pct": null,
       "holders_tracked": 0,
       "as_of": null,
-      "runs": 88,
+      "runs": 89,
       "top10": null,
       "top10_note": "wallet list unavailable \u2014 no live holder snapshot for this lane",
       "thresholds": "FLAGGED top10>=50 or largest>=20; CAUTION top10>=30 or largest>=10"
@@ -685,7 +685,7 @@
       "top10_pct": null,
       "largest_pct": null,
       "reason": "SOL holders are measured through the WSOL proxy \u2014 top holders are wrapping contracts and bridges, not a token holder base",
-      "checked_at": "2026-11-29T07:24:17.933Z",
+      "checked_at": "2026-11-29T08:24:20.240Z",
       "thresholds": "FLAGGED top10>=50 or largest>=20; CAUTION top10>=30 or largest>=10"
     },
     "happy": {
@@ -738,9 +738,9 @@
         "amount_usdc": 3.9819,
         "dest_dist_to_buy_pp": 14.22,
         "score_pct_per_day": 3.98,
-        "net_gain_usd": 0.3793,
+        "net_gain_usd": 0.3794,
         "net_return_pct": 9.53,
-        "hold_hours_rw": 57.4
+        "hold_hours_rw": 57.5
       },
       {
         "kind": "open_loan",
@@ -786,7 +786,7 @@
         "amount_usdc": 3.9819,
         "dest_dist_to_buy_pp": 16.03,
         "score_pct_per_day": 0.68,
-        "net_gain_usd": 0.3793,
+        "net_gain_usd": 0.3794,
         "net_return_pct": 9.53,
         "hold_hours_rw": 337.3
       },
@@ -798,7 +798,7 @@
         "amount_usdc": 3.9868,
         "dest_dist_to_buy_pp": 16.03,
         "score_pct_per_day": 0.68,
-        "net_gain_usd": 0.3798,
+        "net_gain_usd": 0.3799,
         "net_return_pct": 9.53,
         "hold_hours_rw": 337.3
       },
@@ -808,11 +808,11 @@
         "source": "WIF",
         "dest": "SOL",
         "amount_usdc": 3.9819,
-        "dest_dist_to_buy_pp": 2.45,
-        "score_pct_per_day": 0.65,
+        "dest_dist_to_buy_pp": 2.26,
+        "score_pct_per_day": 0.64,
         "net_gain_usd": 0.1803,
         "net_return_pct": 4.53,
-        "hold_hours_rw": 167.1
+        "hold_hours_rw": 168.6
       },
       {
         "kind": "prospective",
@@ -820,11 +820,11 @@
         "source": "RAY",
         "dest": "SOL",
         "amount_usdc": 3.9868,
-        "dest_dist_to_buy_pp": 2.45,
-        "score_pct_per_day": 0.65,
+        "dest_dist_to_buy_pp": 2.26,
+        "score_pct_per_day": 0.64,
         "net_gain_usd": 0.1805,
         "net_return_pct": 4.53,
-        "hold_hours_rw": 167.1
+        "hold_hours_rw": 168.6
       },
       {
         "kind": "prospective",
@@ -833,13 +833,13 @@
         "dest": "RAY",
         "amount_usdc": 3.9819,
         "dest_dist_to_buy_pp": 5,
-        "score_pct_per_day": 0.39,
-        "net_gain_usd": 0.3793,
+        "score_pct_per_day": 0.38,
+        "net_gain_usd": 0.3794,
         "net_return_pct": 9.53,
-        "hold_hours_rw": 582.8
+        "hold_hours_rw": 594.9
       }
     ],
-    "turnover_at": "2026-11-29T08:17:08.712Z",
+    "turnover_at": "2026-11-29T08:22:08.075Z",
     "open_paper_loans": [
       {
         "id": "loan-1",
@@ -884,7 +884,7 @@
       "last_scan": "2026-11-29T08:18:11.954Z",
       "best_edge_pct": -1.0236
     },
-    "runs": 1658,
+    "runs": 1659,
     "note": "PAPER ONLY \u2014 rotation is paper until Alex approves a real move naming source, destination and amount"
   },
   "shadow": [
@@ -898,9 +898,9 @@
       "trailing_armed": false,
       "trades": 1,
       "fees_token": 0.000322579433,
-      "earned_pct": 0.564258899630159,
-      "last_processed_price": 70.762,
-      "last_processed_at": "2026-11-29T08:16:47.348Z",
+      "earned_pct": 0.6231127061475291,
+      "last_processed_price": 70.6256,
+      "last_processed_at": "2026-11-29T08:21:47.842Z",
       "seeded_at": "2026-11-24T19:00:31.552Z"
     },
     {
@@ -913,9 +913,9 @@
       "trailing_armed": true,
       "trades": 8,
       "fees_token": 0.0016011854285385132,
-      "earned_pct": -3.2270292220302337,
-      "last_processed_price": 70.762,
-      "last_processed_at": "2026-11-29T08:16:47.348Z",
+      "earned_pct": -3.0581998372495307,
+      "last_processed_price": 70.6256,
+      "last_processed_at": "2026-11-29T08:21:47.842Z",
       "seeded_at": "2026-11-24T19:00:31.552Z"
     },
     {
@@ -928,9 +928,9 @@
       "trailing_armed": false,
       "trades": 0,
       "fees_token": 0,
-      "earned_pct": -3.4794513251237333,
-      "last_processed_price": 0.0002453,
-      "last_processed_at": "2026-11-29T08:18:53.437Z",
+      "earned_pct": -2.5984019905406774,
+      "last_processed_price": 0.0002419,
+      "last_processed_at": "2026-11-29T08:23:44.900Z",
       "seeded_at": "2026-11-24T19:00:31.552Z"
     },
     {
@@ -943,9 +943,9 @@
       "trailing_armed": false,
       "trades": 1,
       "fees_token": 215.00233006575,
-      "earned_pct": -3.5537331881422505,
-      "last_processed_price": 0.0002453,
-      "last_processed_at": "2026-11-29T08:18:53.437Z",
+      "earned_pct": -2.554831643842476,
+      "last_processed_price": 0.0002419,
+      "last_processed_at": "2026-11-29T08:23:44.900Z",
       "seeded_at": "2026-11-24T19:00:31.552Z"
     }
   ],
